@@ -48,6 +48,7 @@ Agrega variables temporales cíclicas (seno/coseno) para capturar patrones cícl
 ## Módulo de Entrenamiento de Modelos
 
 Entrena modelos de ML con validación cruzada para series temporales.
+
 <img width="420" height="510" alt="image" src="https://github.com/user-attachments/assets/f4037fcc-3bdc-4160-b266-0eb3ebecddbc" />
 
 
