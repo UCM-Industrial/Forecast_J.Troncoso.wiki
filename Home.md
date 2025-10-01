@@ -1,4 +1,4 @@
-# Table of Contents
+# Tabla de contenidos
 
 - [Introducción](https://github.com/UCM-Industrial/Forecast_J.Troncoso/wiki/Introducci%C3%B3n)
 - [Instalación](https://github.com/UCM-Industrial/Forecast_J.Troncoso/wiki/Instalaci%C3%B3n)
