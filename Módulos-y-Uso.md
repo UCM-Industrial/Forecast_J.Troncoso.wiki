@@ -59,3 +59,8 @@ Entrena modelos de ML con validación cruzada para series temporales.
     3. Activa búsqueda de grid search si es necesario.
     4. Evalúa con métricas (R², MAE) y descarga el modelo (.zip[.pkl, .json]).
 - **Salidas**: Modelo entrenado, datos del modelo, métricas, gráficos de importancia y SHAP.
+
+## Video ejemplo
+
+[![Video Ejemplo](https://img.youtube.com/vi/hRfeDqoBLQk/0.jpg)](https://youtu.be/hRfeDqoBLQk)
+
