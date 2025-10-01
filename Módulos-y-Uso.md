@@ -21,8 +21,6 @@ Salidas: DataFrame con promedios regionales, convertido a zona horaria America/S
 ##  Módulo de Descomposición de Series Temporales
 Analiza series temporales para identificar tendencias, estacionalidades y residuos usando STL/MSTL.
 
-<img width="602" height="336" alt="image" src="https://github.com/user-attachments/assets/3765103d-4d84-40f2-9e1b-8752df08d34c" />
-
 Entradas: Archivo CSV con series temporales (e.g., generación horaria).
 
 - Uso en Streamlit:
@@ -31,3 +29,30 @@ Entradas: Archivo CSV con series temporales (e.g., generación horaria).
     3. Visualiza la descomposición.
 - Salidas: Componentes descompuestos (tendencia, estacionalidad, residuo) en gráficos interactivos con Plotly.
 
+##  Módulo de Ingeniería de Características
+Agrega variables temporales cíclicas (seno/coseno) para capturar patrones cíclicos en los datos u otras transformaciones.
+
+<img width="596" height="345" alt="image" src="https://github.com/user-attachments/assets/03d42e30-81ff-49c1-9888-8caf11901379" />
+
+
+- **Entradas**: DataFrame con timestamps.
+- **Uso en Streamlit**:
+    1. Carga datos procesados.
+    2. Selecciona variables temporales (hora, día, mes, año).
+    3. Genera características cíclicas.
+- **Salidas**: DataFrame ampliado con columnas como hour_sin, hour_cos, year.
+### Video Ejemplo
+
+[![Video Ejemplo](https://img.youtube.com/vi/k_w6GnmMYo8/0.jpg)](https://youtu.be/k_w6GnmMYo8)
+
+## Módulo de Entrenamiento de Modelos
+
+Entrena modelos de ML (principalmente XGBoost) con validación cruzada para series temporales.
+
+- **Entradas**: DataFrame preparado, variable objetivo (e.g., generación solar).
+- **Uso en Streamlit**:
+    1. Carga datos.
+    2. Selecciona modelo, predictores y hiperparámetros.
+    3. Activa búsqueda de grid search si es necesario.
+    4. Evalúa con métricas (R², MAE) y descarga el modelo (.zip[.pkl, .json]).
+- **Salidas**: Modelo entrenado, datos del modelo, métricas, gráficos de importancia y SHAP.
