@@ -18,3 +18,16 @@ Salidas: DataFrame con promedios regionales, convertido a zona horaria America/S
 ### Video Ejemplo
 [![Video Ejemplo](https://img.youtube.com/vi/1AugPDiJHLw/0.jpg)](https://youtu.be/1AugPDiJHLw)
 
+##  Módulo de Descomposición de Series Temporales
+Analiza series temporales para identificar tendencias, estacionalidades y residuos usando STL/MSTL.
+
+<img width="602" height="336" alt="image" src="https://github.com/user-attachments/assets/3765103d-4d84-40f2-9e1b-8752df08d34c" />
+
+Entradas: Archivo CSV con series temporales (e.g., generación horaria).
+
+- Uso en Streamlit:
+    1. Carga el archivo.
+    2. Selecciona columnas y ciclos (diario, anual).
+    3. Visualiza la descomposición.
+- Salidas: Componentes descompuestos (tendencia, estacionalidad, residuo) en gráficos interactivos con Plotly.
+
