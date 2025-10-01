@@ -1,7 +1,7 @@
 ## Prerrequisitos
 
-Python 3.13 o superior.
-Git para clonar el repositorio.
+* Python 3.13 o superior.
+* Git para clonar el repositorio.
 
 ## Pasos de Instalación
 
